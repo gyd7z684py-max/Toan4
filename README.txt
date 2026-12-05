@@ -1,11 +1,3 @@
-LUYỆN TOÁN LỚP 4 V2.0
-1. Giải nén ZIP trên Windows. Không mở index.html trực tiếp trên iPhone.
-2. Tạo tài khoản GitHub, tạo repository Public tên toan4.
-3. Add file > Upload files: tải toàn bộ các file trong thư mục đã giải nén lên thư mục gốc repository. Commit changes.
-4. Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
-5. Chờ triển khai, mở đường dẫn HTTPS do Pages hiển thị. Thông thường https://TEN-TAI-KHOAN.github.io/toan4/.
-6. iPhone: mở đường dẫn bằng Safari > Chia sẻ > Thêm vào MH chính. Chrome cũng dùng được qua HTTPS.
-7. Mở ứng dụng trực tuyến lần đầu, chờ tải hoàn tất. Sau đó thử tắt mạng và mở lại. Lịch sử chỉ lưu trên thiết bị/trình duyệt hiện tại.
-Kiểm thử cục bộ Windows nếu đã cài Python: mở Terminal tại thư mục này, chạy py -m http.server 8000 rồi truy cập http://localhost:8000.
-Đổi chế độ hoặc độ khó sẽ tạo đề mới. In đề bằng nút In đề A4. Chấm tự luận theo đáp số, không chấm cách trình bày. Lịch sử tối đa 200 bài. Không đồng bộ giữa thiết bị.
-Kiểm thử: Node kiểm tra cú pháp app.js và sw.js; sinh 3000 đề kiểm tra số câu, tổng điểm, số phương án và đáp án trong phương án. Chưa kiểm thử giao diện trên iPhone hoặc hosting thực tế.
+ÔN TẬP LỚP 4 V3.0 — HỌC KỲ I
+Cập nhật GitHub Pages: giải nén ZIP, vào repository Toan4 > Code > Add file > Upload files. Tải tất cả file trong thư mục gốc lên, commit vào main. Giữ nguyên Settings > Pages. Chờ Actions thành công, mở lại https://gyd7z684py-max.github.io/Toan4/ . Nếu còn V2, đóng và mở lại website khi có mạng; service worker mới sẽ thay cache cũ. Có thể cần tải lại lần nữa. Không xóa dữ liệu website nếu muốn giữ lịch sử.
+Toán: 8 trắc nghiệm, 5 bài tự luận. Tiếng Việt: 6 điểm tự động, 4 điểm phụ huynh chấm. Chuyên đề có thang điểm riêng, lịch sử quy đổi /10. Chấm phần viết trước khi chuyển đề; chưa hỗ trợ mở lại bài viết đã nộp. Lịch sử lưu trên thiết bị, không đồng bộ. Đề in và đáp án in riêng. Nội dung kiến thức chung, chưa đối chiếu từng bài SGK. Ngân hàng Tiếng Việt hữu hạn, có thể lặp. Ba mức độ Tiếng Việt chủ yếu thay đổi yêu cầu viết. Kiểm thử Node: cú pháp và cấu trúc 6000 đề, chưa kiểm thử trình duyệt thực tế.
